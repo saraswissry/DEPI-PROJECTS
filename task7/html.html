@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Variables and Operations</title>
+</head>
+<body>
+
+    <h1>JavaScript Variables and Operations</h1>
+    <script>
+        console.log("Value of number1 before external.js:", number1);
+    </script>
+
+    <script src="External.js"></script>
+
+    <script>
+        console.log("Value of number1 after external.js:", number1);
+    </script>
+    <script>
+    
+        console.log("Summation of number1 and number2:", number1 + number2);
+    
+        
+        console.log("Summation of flag and number2:", flag + number2);
+    
+        
+        console.log("Summation of firstName and flag:", firstName + flag);
+    
+        
+        console.log("Summation of number1 and firstName:", number1 + firstName);
+    
+       
+        console.log("Multiplication of number1 and flag:", number1 * flag);
+    
+       
+        console.log("Division of number1 by lastName:", number1 / lastName);
+    
+       
+        console.log(`Full name: ${firstName} ${middleName} ${lastName}`);
+    </script>
+    
+
+</body>
+</html>

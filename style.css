@@ -1,0 +1,46 @@
+/* Tag Selectors */
+p {
+    font-size: 16px;
+    color: #333;
+}
+
+/* Class Selectors */
+.highlight {
+    background-color: yellow;
+}
+
+/* ID Selectors */
+#footer {
+    background-color: lightgray;
+    padding: 20px;
+}
+
+/* Attribute Selectors */
+a[title] {
+    color: blue;
+}
+
+/* Combined Selectors */
+footer li {
+    list-style: none;
+    display: inline;
+}
+
+/* Pseudo-classes and Pseudo-elements */
+a:visited {
+    color: purple;
+}
+
+p::first-line {
+    font-weight: bold;
+}
+
+/* Descendant Selectors */
+p a {
+    text-decoration: none;
+}
+
+/* Child Selectors */
+ul > li {
+    color: green;
+}

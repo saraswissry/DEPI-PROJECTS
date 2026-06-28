@@ -1,0 +1,105 @@
+/* الأنماط العامة للصفحة */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #d5d3f0;
+    transition: background-color 0.3s, color 0.3s; /* الانتقال للتغييرات السريعة */
+}
+
+/* إعدادات الحاويات */
+.settings-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #d5d3f0 50%, #9b95f1 50%);
+}
+
+.settings-box {
+    background-color: white;
+    padding: 40px 70px;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    width: 350px;
+    text-align: center;
+    position: relative;
+}
+
+/* عنوان الإعدادات */
+.settings-box h2 {
+    margin-bottom: 30px;
+    font-weight: 600;
+    color: #4c489d;
+}
+
+/* إعدادات المجموعات */
+.setting-group {
+    position: relative;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.setting-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 500;
+    color: #4c489d;
+}
+
+/* تنسيقات القائمة المنسدلة */
+.setting-group select {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-bottom: 2px solid #ccc;
+    outline: none;
+    transition: 0.3s;
+    background-color: #f9f9f9;
+}
+
+.setting-group select:focus {
+    border-color: #4c489d;
+}
+
+/* زر إعادة التعيين */
+#reset-button {
+    background-color: #4c489d;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 50px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s;
+    margin-top: 20px;
+}
+
+#reset-button:hover {
+    background-color: #3b3687;
+}
+
+/* الأنماط الخاصة بالسمة الداكنة */
+body.dark-mode {
+    background-color: #2c2c2c; /* لون الخلفية للسمة الداكنة */
+    color: #f1f1f1; /* لون النص للسمة الداكنة */
+}
+
+.settings-box.dark-mode {
+    background-color: #444; /* لون خلفية المربع في السمة الداكنة */
+    color: #f1f1f1;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.6);
+}
+
+/* أحجام الخطوط المختلفة */
+body.small-font {
+    font-size: 14px;
+}
+
+body.medium-font {
+    font-size: 16px; /* الحجم الافتراضي */
+}
+
+body.large-font {
+    font-size: 18px;
+}

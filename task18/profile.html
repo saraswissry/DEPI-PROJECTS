@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Settings</title>
+    <link rel="stylesheet" href="styleprofile.css">
+</head>
+<body>
+
+    <div class="settings-wrapper">
+        
+        <div class="settings-box">
+            <h2>Profile Settings</h2>
+
+           
+            <div class="setting-group">
+                <label for="theme-select">Theme Mode:</label>
+                <select id="theme-select">
+                    <option value="light">Light Mode</option>
+                    <option value="dark">Dark Mode</option>
+                </select>
+            </div>
+
+            <!-- اختيار حجم الخط -->
+            <div class="setting-group">
+                <label for="font-size-select">Font Size:</label>
+                <select id="font-size-select">
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                </select>
+            </div>
+
+            <!-- اختيار تفضيل اللغة -->
+            <div class="setting-group">
+                <label for="language-select">Language Preference:</label>
+                <select id="language-select">
+                    <option value="en">English</option>
+                    <option value="ar">Arabic</option>
+                </select>
+            </div>
+
+            <!-- زر إعادة التعيين -->
+            <button id="reset-button">Reset to Default</button>
+        </div>
+    </div>
+
+    <!-- رابط إلى ملف JavaScript -->
+    <script src="scriptprofile.js"></script>
+</body>
+</html>

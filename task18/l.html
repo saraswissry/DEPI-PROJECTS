@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+
+    <style>
+        /* General Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+
+        /* Login Box */
+        .login-wrapper {
+            width: 100%;
+            max-width: 400px;
+            padding: 20px;
+        }
+
+        .login-box {
+            background-color: white;
+            padding: 40px 70px;
+            border-radius: 10px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .login-box h2 {
+            margin-bottom: 30px;
+            font-weight: 600;
+            color: #000000;
+        }
+
+        /* Input Fields */
+        .input-group {
+            position: relative;
+            margin-bottom: 20px;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            border: none;
+            border-bottom: 2px solid white;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        .input-group input:focus {
+            transform: scale(1.05);
+            border-color: orange;
+        }
+
+        .error {
+            color: red;
+            font-size: 12px;
+            margin-top: 5px;
+            display: none;
+        }
+
+        /* Remember Me Section */
+        .remember-me {
+            display: flex;
+            align-items: center;
+            margin: 20px 0;
+        }
+
+        .remember-me input {
+            margin-right: 10px;
+        }
+
+        /* Login Button */
+        .login-btn {
+            background-color: orange;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 50px;
+            cursor: pointer;
+            width: 100%;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+
+        .login-btn:hover {
+            background-color: darkorange;
+            transform: scale(1.05);
+        }
+
+        /* Admin Warning */
+        .admin-warning {
+            margin-top: 20px;
+        }
+
+        .admin-warning a {
+            color: orange;
+            text-decoration: none;
+        }
+
+        .admin-warning a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-wrapper">
+        <div class="login-box">
+            <h2>Log In</h2>
+            <form id="loginForm">
+                <div class="input-group">
+                    <input type="email" id="email" placeholder="User name / Email" required>
+                    <small class="error" id="emailError"></small>
+                </div>
+                <div class="input-group">
+                    <input type="password" id="password" placeholder="Password" required>
+                    <small class="error" id="passwordError"></small>
+                </div>
+                <div class="remember-me">
+                    <input type="checkbox" id="remember-me">
+                    <label for="remember-me">Remember Me</label>
+                </div>
+                <button type="submit" class="login-btn">LOG IN</button>
+                <div class="admin-warning">
+                    <p>If you're not an admin, <a href="#">continue.</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', function (e) {
+            e.preventDefault(); // Prevent form from submitting
+
+            const email = document.getElementById('email').value.trim();
+            const password = document.getElementById('password').value.trim();
+
+            let valid = true;
+
+            // Email validation
+            if (email === "") {
+                document.getElementById('emailError').textContent = "Email is required.";
+                document.getElementById('emailError').style.display = 'block';
+                valid = false;
+            } else {
+                document.getElementById('emailError').style.display = 'none';
+            }
+
+            // Password validation
+            if (password === "") {
+                document.getElementById('passwordError').textContent = "Password is required.";
+                document.getElementById('passwordError').style.display = 'block';
+                valid = false;
+            } else {
+                document.getElementById('passwordError').style.display = 'none';
+            }
+
+            // If valid, submit the form (for now, just an alert)
+            if (valid) {
+                alert("Form submitted successfully!");
+            }
+        });
+    </script>
+</body>
+</html>

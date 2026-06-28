@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animal Quiz</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+
+<div id="header-container">
+    <div id="timer">Time Left: <span id="time">05:00</span></div>
+    <div id="warning" class="warning">You have left the exam tab! You have only 3 attempts.</div>
+</div>
+
+<div id="lockMessage" class="lock-message">The exam is locked due to leaving the page more than 3 times.</div>
+
+<div id="exam-container">
+  
+    <div class="question-box">
+        <p>1. What is the fastest animal in the world?</p>
+        <input type="radio" name="q1" value="Cheetah" onclick="saveAnswer('q1', this.value)"> Cheetah<br>
+        <input type="radio" name="q1" value="Lion" onclick="saveAnswer('q1', this.value)"> Lion<br>
+        <input type="radio" name="q1" value="Tiger" onclick="saveAnswer('q1', this.value)"> Tiger<br>
+    </div>
+
+    <div class="question-box">
+        <p>2. What is the largest animal on earth?</p>
+        <input type="radio" name="q2" value="Blue Whale" onclick="saveAnswer('q2', this.value)"> Blue Whale<br>
+        <input type="radio" name="q2" value="Elephant" onclick="saveAnswer('q2', this.value)"> Elephant<br>
+        <input type="radio" name="q2" value="Giraffe" onclick="saveAnswer('q2', this.value)"> Giraffe<br>
+    </div>
+
+    <div class="question-box">
+        <p>3. Which animal is known as the "King of the Jungle"?</p>
+        <input type="radio" name="q3" value="Tiger" onclick="saveAnswer('q3', this.value)"> Tiger<br>
+        <input type="radio" name="q3" value="Lion" onclick="saveAnswer('q3', this.value)"> Lion<br>
+        <input type="radio" name="q3" value="Bear" onclick="saveAnswer('q3', this.value)"> Bear<br>
+    </div>
+
+    
+   
+
+    <button onclick="finishExam()" id="doneButton">Done</button>
+</div>
+
+</body>
+</html>

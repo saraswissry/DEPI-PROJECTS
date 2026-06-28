@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Contact Us</h2>
+        <form action="#">
+            <div class="form-control">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-control">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-control">
+                <label for="whatsapp">Whatsapp Number</label>
+                <input type="tel" id="whatsapp" name="whatsapp">
+            </div>
+            <div class="form-control">
+                <label for="facebook">Facebook</label>
+                <input type="text" id="facebook" name="facebook">
+            </div>
+            <div class="form-control">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+            </div>
+            <div class="form-control">
+                <label>Contact Method</label><br>
+                <input type="radio" id="contact-email" name="contact-method" value="email" checked>
+                <label for="contact-email">Email</label><br>
+                <input type="radio" id="contact-facebook" name="contact-method" value="facebook">
+                <label for="contact-facebook">Facebook</label><br>
+                <input type="radio" id="contact-whatsapp" name="contact-method" value="whatsapp">
+                <label for="contact-whatsapp">Whatsapp</label>
+            </div>
+            <div class="form-control">
+                <label for="subject">Subject</label>
+                <select id="subject" name="subject">
+                    <option value="general">General Inquiry</option>
+                    <option value="feedback">Feedback</option>
+                    <option value="support">Support</option>
+                </select>
+            </div>
+            <div class="form-control">
+                <label for="priority">Priority</label>
+                <input type="radio" id="priority-high" name="priority" value="high">
+                <label for="priority-high">High</label>
+                <input type="radio" id="priority-medium" name="priority" value="medium" checked>
+                <label for="priority-medium">Medium</label>
+                <input type="radio" id="priority-low" name="priority" value="low">
+                <label for="priority-low">Low</label>
+            </div>
+            <div class="form-control">
+                <label for="attachment">Attachment</label>
+                <input type="file" id="attachment" name="attachment">
+            </div>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</body>
+</html>

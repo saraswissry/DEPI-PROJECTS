@@ -1,0 +1,38 @@
+console.log(x); // undefined
+var x = 5;
+console.log(x); // 5
+
+
+console.log(y); // ReferenceError: Cannot access 'y' before initialization
+let y = 10;
+console.log(y); // هذا السطر لن يُنفذ بسبب الخطأ أعلاه
+
+
+console.log(z); // ReferenceError: Cannot access 'z' before initialization
+const z = 15;
+console.log(z); // هذا السطر لن يُنفذ بسبب الخطأ أعلاه
+
+
+{
+    let a = 1;
+    const b = 2;
+    console.log(a); // 1
+    console.log(b); // 2
+}
+
+console.log(a); // ReferenceError: a is not defined
+console.log(b); // ReferenceError: b is not defined
+
+function testBlockScope() {
+    if (true) {
+        var x = 1; // Function-scoped
+        let y = 2; // Block-scoped
+    }
+    console.log(x); // 1
+    console.log(y); // ReferenceError: y is not defined
+}
+
+testBlockScope();
+
+
+  

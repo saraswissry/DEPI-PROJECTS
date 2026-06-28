@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نتيجة الامتحان</title>
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        // عرض النتيجة من sessionStorage
+        window.onload = function () {
+            const score = sessionStorage.getItem('score') || 0;
+            document.getElementById('result').innerText = `نتيجتك هي: ${score} من 3`;
+        }
+
+        // دالة لمسح بيانات الامتحان عند الضغط على زر "إعادة الامتحان"
+        function resetExam() {
+            sessionStorage.clear(); // مسح جميع البيانات المخزنة في sessionStorage
+            window.location.href = 'index.html'; // الانتقال إلى صفحة الامتحان
+        }
+    </script>
+</head>
+<body>
+
+<div id="result-container">
+    <h1 id="result">نتيجتك هي: </h1>
+    <!-- زر لإعادة الامتحان واستدعاء دالة resetExam -->
+    <button id="resetButton" onclick="resetExam()">إعادة الامتحان</button>
+</div>
+
+</body>
+</html>
